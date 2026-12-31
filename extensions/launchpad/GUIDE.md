@@ -366,7 +366,7 @@ in Keys mode to switch to Expanded view.
 - **SNAPSHOT page:** two 2 × 4 groups across rows 1–2 of all eight columns.
   **Parameter snapshots (left group, cols 1–4):** 7 slots on all 16 tracks;
   row 1 cols 1–4 = slots 1–4, row 2 cols 1–3 = slots 5–7, and row 2 col 4
-  (row_up 6 col 3, note 74) is the **bright yellow modulator** for the
+  (row_up 6 col 3, note 74) is the **bright amber modulator** for the
   parameters. **Filter snapshots (right group, cols 5–8):** 7 slots on tracks
   1–8 only (tracks 9–16 show a dark group); row 1 cols 5–8 = slots 1–4, row 2
   cols 5–7 = slots 5–7, and row 2 col 8 (row_up 6 col 7, note 78) is the
@@ -606,7 +606,7 @@ you change a term.
 | **Arpeggiator toggle** | Arp toggle, arpeggiator button, arpeggiator on/off | Column 1 row 1 on the ARP page in Keys page and Drum Keys |
 | **Arpeggiator Hold** | Hold pad, arp hold | Column 1 row 2 on the ARP page in Keys page and Drum Keys |
 | **Arpeggiator rate / type / range pads** | Arp options, arp option pads | Column 2 rows 1/2 for rate up/down, column 3 rows 1/2 for type up/down and column 4 rows 1/2 for range up/down on the ARP page |
-| **SNAPSHOT page** | Snapshot page, combined snapshot page | Rows 1–2 of all eight columns on the Keys page and Drum Keys, with two 2 × 4 groups. Left group: 7 parameter (synth) snapshots for all 16 tracks (row 1 cols 1–4 = S1–S4, row 2 cols 1–3 = S5–S7) and the bright yellow modulator at row 2 col 4 (note 74); empty pads dim yellow (14), stored pads amber (9). Right group: 7 filter snapshots for tracks 1–8 only (row 1 cols 5–8 = S1–S4, row 2 cols 5–7 = S5–S7) and the bright light blue-green modulator at row 2 col 8 (note 78); empty pads dim pink (58), stored pads purple (49). Active slot green (21), modulation target pulsing red (5). Long press then press to save; tap to recall; Shift + long press then press to delete. Hold a group's modulator and press one stored snapshot in that group to modulate from the current settings to that snapshot. Auto Capture Settings (User settings row 6 pad 6, default off) saves the starting settings to the next empty snapshot when modulating from unsaved settings. Column 8 faders and pattern launch cover the column 8 snapshot pads while active |
+| **SNAPSHOT page** | Snapshot page, combined snapshot page | Rows 1–2 of all eight columns on the Keys page and Drum Keys, with two 2 × 4 groups. Left group: 7 parameter (synth) snapshots for all 16 tracks (row 1 cols 1–4 = S1–S4, row 2 cols 1–3 = S5–S7) and the bright amber modulator at row 2 col 4 (note 74); empty pads dim yellow (14), stored pads amber (9). Right group: 7 filter snapshots for tracks 1–8 only (row 1 cols 5–8 = S1–S4, row 2 cols 5–7 = S5–S7) and the bright light blue-green modulator at row 2 col 8 (note 78); empty pads dim pink (58), stored pads purple (49). Active slot green (21), modulation target pulsing red (5). Long press then press to save; tap to recall; Shift + long press then press to delete. Hold a group's modulator and press one stored snapshot in that group to modulate from the current settings to that snapshot. Auto Capture Settings (User settings row 6 pad 6, default off) saves the starting settings to the next empty snapshot when modulating from unsaved settings. Column 8 faders and pattern launch cover the column 8 snapshot pads while active |
 | **64-step page** | 64-step sequencer page, step page | Whole-grid page opened with right-column CC 69 (Pro Steps CC 79) in Pattern view and Keys mode: four bars at a time (rows 1–2 = steps 1–8 and 9–16 of the first bar, then the next three bars); Up/Down switch bars 1–4 and 5–8; steps past the pattern length are dark and inert. Green = notes, dark = empty, pulsing yellow = held, pulsing white = playing, dim white = note length span. Live-recorded notes round to the nearest step; pickup positions just before the loop start clamp to the first step and positions at or past the pattern end (including the second half of the final step) clamp to the last step, so sustained notes on the first or last step light reliably. Hold an XY key and press a step to add or remove that pitch; tap a step with notes to turn it off and tap again to restore them; tap an empty step to add the last note played; hold a step for twice the long press time, then tap a later step to change its note length |
 | **Row launcher** | Row launch mode, pattern row launcher | Shift+Left right-column mode in Pattern view: pads 1–8 launch that row's pattern on all eight tracks of the current bank, skipping missing patterns; Up/Down change the pattern page; Right closes |
 | **Track selector** | Keys track selector, track select mode | Shift+Left right-column mode in Keys mode: page 1–8 pads select tracks 1–8 (dim blue 39, selected light blue 37), page 9–16 pads select tracks 9–16 (dim purple 51, selected purple 49; Up/Down or a second Shift+Left change the page); Right closes. The selection stays until another track is selected or the XY active track changes |
@@ -626,7 +626,9 @@ you change a term.
 
 - Edit this file (`GUIDE.md`) for text changes. Sections use plain Markdown.
 - Edit `guide_diagrams.py` to change a diagram layout, label or color. Run it
-  with Python 3 to regenerate all SVG and PNG files in `guide-assets/`.
+  with Python 3 to regenerate all SVG and PNG files in `guide-assets/`. The
+  simple user guide is [USER_GUIDE.md](USER_GUIDE.md); its three mode diagrams
+  are `user-session`, `user-scene` and `user-keys` in `guide-assets/`.
 - The diagrams are grouped by feature, so adding a mode or control only needs
   one section and one diagram change.
 - Keep the naming in [Naming choices](#naming-choices) in sync with the rest of

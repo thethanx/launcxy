@@ -520,15 +520,15 @@ int main() {
     CHECK(key_led(1 | opxy::pattern_notes::kLedSeqStep | 2 |
                   opxy::pattern_notes::kLedSeqPlaying).pulse);
     // SNAPSHOT modulator pads are always bright in their bank colour: filter
-    // light blue-green (33, no bit 3), parameter yellow (13, bit 3), pulsing
+    // light blue-green (33, no bit 3), parameter amber (9, bit 3), pulsing
     // while held or while that bank transitions.
     CHECK(key_led(1 | opxy::pattern_notes::kLedSnapshotTransition).value == kLightBlueGreen);
     CHECK(!key_led(1 | opxy::pattern_notes::kLedSnapshotTransition).pulse);
     CHECK(key_led(1 | opxy::pattern_notes::kLedSnapshotTransition | 4).value == kLightBlueGreen);
     CHECK(key_led(1 | opxy::pattern_notes::kLedSnapshotTransition | 4).pulse);
-    CHECK(key_led(1 | opxy::pattern_notes::kLedSnapshotTransition | 8).value == kYellow);
+    CHECK(key_led(1 | opxy::pattern_notes::kLedSnapshotTransition | 8).value == kAmber);
     CHECK(!key_led(1 | opxy::pattern_notes::kLedSnapshotTransition | 8).pulse);
-    CHECK(key_led(1 | opxy::pattern_notes::kLedSnapshotTransition | 4 | 8).value == kYellow);
+    CHECK(key_led(1 | opxy::pattern_notes::kLedSnapshotTransition | 4 | 8).value == kAmber);
     CHECK(key_led(1 | opxy::pattern_notes::kLedSnapshotTransition | 4 | 8).pulse);
     // Active snapshot: green. Target snapshot: pulsing red. Filter bank:
     // stored purple, empty dim pink. Parameter bank: stored amber, empty dim

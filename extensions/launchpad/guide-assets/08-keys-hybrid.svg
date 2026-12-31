@@ -150,8 +150,8 @@
 <text x="988" y="508.74399999999997" font-size="10.2" fill="#1b2430" text-anchor="start" font-weight="500">SNAPSHOT page: two 2x4 groups across rows 1–2 of</text>
 <text x="988" y="522.208" font-size="10.2" fill="#1b2430" text-anchor="start" font-weight="500">all eight columns. Left = 7 parameter snapshots</text>
 <text x="988" y="535.672" font-size="10.2" fill="#1b2430" text-anchor="start" font-weight="500">(row 1 cols 1–4 = S1–S4, row 2 cols 1–3 = S5–S7,</text>
-<text x="988" y="549.1360000000001" font-size="10.2" fill="#1b2430" text-anchor="start" font-weight="500">all 16 tracks) with the bright yellow modulator</text>
-<text x="988" y="562.6000000000001" font-size="10.2" fill="#1b2430" text-anchor="start" font-weight="500">at row 2 col 4 (note 74); empty dim yellow (14),</text>
+<text x="988" y="549.1360000000001" font-size="10.2" fill="#1b2430" text-anchor="start" font-weight="500">all 16 tracks) with the bright amber modulator at</text>
+<text x="988" y="562.6000000000001" font-size="10.2" fill="#1b2430" text-anchor="start" font-weight="500">row 2 col 4 (note 74); empty dim yellow (14),</text>
 <text x="988" y="576.0640000000002" font-size="10.2" fill="#1b2430" text-anchor="start" font-weight="500">stored amber (9). Right = 7 filter snapshots (row</text>
 <text x="988" y="589.5280000000002" font-size="10.2" fill="#1b2430" text-anchor="start" font-weight="500">1 cols 5–8 = S1–S4, row 2 cols 5–7 = S5–S7,</text>
 <text x="988" y="602.9920000000003" font-size="10.2" fill="#1b2430" text-anchor="start" font-weight="500">tracks 1–8 only; tracks 9–16 dark) with the</text>

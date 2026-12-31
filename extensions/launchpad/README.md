@@ -6,6 +6,10 @@ model from its USB product ID and keeps the Mini layout for a Mini. See
 [PRO_MK3.md](PRO_MK3.md) for the Pro MK3 physical button map, live velocity
 behavior and hardware notes.
 
+For a simple start, see [USER_GUIDE.md](USER_GUIDE.md) and the key reference
+[key-combinations.xlsx](key-combinations.xlsx). The rest of this README is the
+full technical reference.
+
 LAUNCXY has five modes, selected by the top row buttons:
 
 - **Pattern view** (Session): launch tracks' patterns with LED feedback.
@@ -277,7 +281,7 @@ the 64-step page, views and faders.
   The SNAPSHOT page has two 2x4 groups across rows 1 and 2 of all eight
   columns. Left group = 7 parameter (synth) snapshots for all 16 tracks: row 1
   columns 1 to 4 are slots 1 to 4, row 2 columns 1 to 3 are slots 5 to 7, and
-  row 2 column 4 (row_up 6 column 3, note 74) is the bright yellow modulator
+  row 2 column 4 (row_up 6 column 3, note 74) is the bright amber modulator
   for parameters. Empty parameter pads are dim yellow (14) and stored ones
   amber (9). Right group = 7 filter snapshots for tracks 1-8, 7 tape mix level
   snapshots for track 14, 7 FX I send level snapshots for track 15 and 7 FX II

@@ -146,8 +146,8 @@
 <text x="602" y="522.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 6, pad 7: dark. The old Keys layout setting is removed; Keys mode always starts on the Keys</text>
 <text x="602" y="538.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">page.</text>
 <circle cx="590" cy="559.0" r="3" fill="#00a6ff"/>
-<text x="602" y="563.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Other pads are dark. Settings save in the LAUNCXY settings on the OP-XY. A short popup on the OP-</text>
-<text x="602" y="579.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">XY screen shows the new setting.</text>
+<text x="602" y="563.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Other pads are dark. Settings save in the LAUNCXY settings on the OP-XY. A short popup on the OP-XY</text>
+<text x="602" y="579.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">screen shows the new setting.</text>
 <text x="586" y="624.0" font-size="16" fill="#1b2430" text-anchor="start" font-weight="800">Defaults</text>
 <text x="602" y="640.6800000000001" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Root C · scale chromatic · Brain off · launch quantization 1/32 · new pattern length 1 bar</text>
 <text x="602" y="658.08" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Long press long (350 ms) · scene launch quantization 1/32 · scene order descending</text>

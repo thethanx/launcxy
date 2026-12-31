@@ -165,7 +165,7 @@ inline bool led_role_only(u32 state, u32 role, u32 options = 0,
 // dim pink (58) and stored ones purple (49); the active snapshot is always
 // green (21) and a modulation target pulses red (5); pads are pulsing white
 // while armed for store and pulsing red while armed for delete; the two
-// modulator pads are steady light blue-green (filter) or yellow (parameter),
+// modulator pads are steady light blue-green (filter) or amber (parameter),
 // pulsing while held or during their transition. Track 9's Brain row is green
 // when enabled and dim red when disabled; track 14 tape mix faders show the
 // marker in light blue and the lit range in dim white. User
@@ -176,12 +176,12 @@ inline bool led_role_only(u32 state, u32 role, u32 options = 0,
 inline Led key_led(u32 state, bool recording = false) {
     if (!(state & 1u)) return Led{kOff, false};
     // Snapshot modulator pad: always bright in its bank colour (filter light
-    // blue-green, parameter yellow from bit 3), pulsing in that colour while
+    // blue-green, parameter amber from bit 3), pulsing in that colour while
     // the modulator is held or its bank transition runs on this track. Bit 21
     // is shared with PerformanceSendHigh, so match the full role.
     if (led_role_only(state, opxy::pattern_notes::kLedSnapshotTransition,
                       4u | 8u | opxy::pattern_notes::kLedSnapshotLevel))
-        return Led{(state & 8u) ? kYellow
+        return Led{(state & 8u) ? kAmber
                  : (state & opxy::pattern_notes::kLedSnapshotLevel) ? kLightBlue
                  : kLightBlueGreen, (state & 4u) != 0};
     // Snapshot pads are checked before the Bar page roles because the active

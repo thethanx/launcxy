@@ -670,7 +670,7 @@ def diagram_keys_hybrid():
         "Three top-corner pages: Left / Right cycle BAR → ARP → SNAPSHOT → BAR and show the exact page name (`BAR`, `ARP`, `SNAPSHOT`) on screen as a popup (white, purple, yellow). The top subpage stays the same when the track changes. BAR and ARP are 2x7 in rows 1–2, cols 1–7; SNAPSHOT uses rows 1–2 of all eight columns while active column 8 faders and pattern launch cover its two column 8 pads. Shift+Left opens the track selector (page 1–8 blue 39/37, page 9–16 purple 51/49; Right closes).",
         "BAR page 2x4: row 1 cols 1–4 = bars 1–4, row 2 cols 1–4 = bars 5–8 (white inside length, playing bar green pulsing, dark past length; long press sets length). Double (row 2 col 5) and Clear notes / Clear parameters (row 2 cols 6–7) are BAR-only and dark elsewhere. Undo (col 7 row 3) works on every subpage.",
         "ARP page: cols 1–4 hold toggle/hold, rate up/down, type up/down and range up/down; other pads of the block are dark.",
-        "SNAPSHOT page: two 2x4 groups across rows 1–2 of all eight columns. Left = 7 parameter snapshots (row 1 cols 1–4 = S1–S4, row 2 cols 1–3 = S5–S7, all 16 tracks) with the bright yellow modulator at row 2 col 4 (note 74); empty dim yellow (14), stored amber (9). Right = 7 filter snapshots (row 1 cols 5–8 = S1–S4, row 2 cols 5–7 = S5–S7, tracks 1–8 only; tracks 9–16 dark) with the bright light blue-green modulator at row 2 col 8 (note 78); empty dim pink (58), stored purple (49). Active slot green (21), target pulsing red (5); modulators always bright in bank colour and pulsing while held or while their transition runs. Long press then press saves; tap recalls; Shift + long press then press deletes. Hold a group's modulator and press one stored snapshot in that group to modulate from current settings to it over the time left in the playing pattern (jump to target when stopped); transient colours reset on release. Auto Capture Settings (settings row 6 col 6, default off) saves the starting settings to the next empty snapshot when modulating from unsaved settings. Each bank keeps its own active slot and transition.",
+        "SNAPSHOT page: two 2x4 groups across rows 1–2 of all eight columns. Left = 7 parameter snapshots (row 1 cols 1–4 = S1–S4, row 2 cols 1–3 = S5–S7, all 16 tracks) with the bright amber modulator at row 2 col 4 (note 74); empty dim yellow (14), stored amber (9). Right = 7 filter snapshots (row 1 cols 5–8 = S1–S4, row 2 cols 5–7 = S5–S7, tracks 1–8 only; tracks 9–16 dark) with the bright light blue-green modulator at row 2 col 8 (note 78); empty dim pink (58), stored purple (49). Active slot green (21), target pulsing red (5); modulators always bright in bank colour and pulsing while held or while their transition runs. Long press then press saves; tap recalls; Shift + long press then press deletes. Hold a group's modulator and press one stored snapshot in that group to modulate from current settings to it over the time left in the playing pattern (jump to target when stopped); transient colours reset on release. Auto Capture Settings (settings row 6 col 6, default off) saves the starting settings to the next empty snapshot when modulating from unsaved settings. Each bank keeps its own active slot and transition.",
         "64-step page (CC 69): tap latches, hold is temporary (pad bright green 21 open, dim green 23 idle); whole grid, four bars at a time, Up/Down switch bars 1–4 and 5–8. Green = notes, dark = empty, yellow pulsing = held, white pulsing = playing; steps past the pattern length are dark and inert. Hold an XY key and tap a step to place that note; tap with no key held toggles the last note; hold a step and press XY keys to toggle pitches; hold a step and tap a later step to sustain its notes until that step.",
         "Column 8 is blank by default (all eight rows). Shift+Right cycles views forward. View (CC 79) turns all eight rows into the launch overlay; Shift creates the next pattern.",
         "Bottom-left 6x6: note grid. Column 7 rows 7–8: green normal pitch bend up/down (no centre pad, no mod-wheel mode). Press Keys a second time for Expanded view. Tracks 9–16 use custom pages (track 9 keyboard/Brain mask, track 10 punch-in FX, track 14 tape keys and tape mix, tracks 11–12 and 15–16 blank, track 13 regular Keys page).",
@@ -753,7 +753,7 @@ def diagram_keys_drum():
         "Three top-corner pages: Left / Right cycle BAR → ARP → SNAPSHOT → BAR and show the exact page name (`BAR`, `ARP`, `SNAPSHOT`) on screen as a popup. BAR and ARP are 2x7 (rows 1–2, cols 1–7); SNAPSHOT uses rows 1–2 of all eight columns. Default BAR 2x4: row 1 cols 1–4 = bars 1–4, row 2 cols 1–4 = bars 5–8; long press sets length. Shift+Left opens the track selector.",
         "Double (row 2 col 5) and Clear notes / Clear parameters (row 2 cols 6–7) work only on the BAR page and are dark elsewhere. Undo (col 7 row 3) works on every subpage.",
         "ARP page: cols 1–4 hold toggle/hold, rate up/down, type up/down and range up/down; other pads of the block are dark.",
-        "SNAPSHOT page: two 2x4 groups across rows 1–2 of all eight columns. Left = 7 parameter snapshots (row 1 cols 1–4 = S1–S4, row 2 cols 1–3 = S5–S7, all 16 tracks) with the bright yellow modulator at row 2 col 4 (note 74); empty dim yellow (14), stored amber (9). Right = 7 filter snapshots (row 1 cols 5–8 = S1–S4, row 2 cols 5–7 = S5–S7, tracks 1–8 only; tracks 9–16 dark) with the bright light blue-green modulator at row 2 col 8 (note 78); empty dim pink (58), stored purple (49). Active slot green (21), target pulsing red (5); modulators always bright in bank colour and pulsing while held or while their transition runs. Long press then press saves; tap recalls; Shift + long press then press deletes. Hold a group's modulator and press one stored snapshot in that group to modulate from current settings to it over the time left in the playing pattern (jump to target when stopped); transient colours reset on release. Auto Capture Settings (settings row 6 col 6, default off) saves the starting settings to the next empty snapshot when modulating from unsaved settings. Each bank keeps its own active slot and transition.",
+        "SNAPSHOT page: two 2x4 groups across rows 1–2 of all eight columns. Left = 7 parameter snapshots (row 1 cols 1–4 = S1–S4, row 2 cols 1–3 = S5–S7, all 16 tracks) with the bright amber modulator at row 2 col 4 (note 74); empty dim yellow (14), stored amber (9). Right = 7 filter snapshots (row 1 cols 5–8 = S1–S4, row 2 cols 5–7 = S5–S7, tracks 1–8 only; tracks 9–16 dark) with the bright light blue-green modulator at row 2 col 8 (note 78); empty dim pink (58), stored purple (49). Active slot green (21), target pulsing red (5); modulators always bright in bank colour and pulsing while held or while their transition runs. Long press then press saves; tap recalls; Shift + long press then press deletes. Hold a group's modulator and press one stored snapshot in that group to modulate from current settings to it over the time left in the playing pattern (jump to target when stopped); transient colours reset on release. Auto Capture Settings (settings row 6 col 6, default off) saves the starting settings to the next empty snapshot when modulating from unsaved settings. Each bank keeps its own active slot and transition.",
         "64-step page (CC 69): tap latches, hold is temporary (pad bright green 21 open, dim green 23 idle); whole grid, four bars at a time, Up/Down switch bars 1–4 and 5–8. Green = notes, dark = empty, yellow pulsing = held, white pulsing = playing; steps past the pattern length are dark and inert. Last note per track fallback 60 instrument / 53 drum; hold a step and press XY keys to toggle pitches; tap toggles the last note; hold a step and tap a later step to sustain its notes until that step.",
         "Bottom-left 6x4: 24 drum pads (light blue; dark if no sample). Keys Mute (CC 59) replaces Shift + drum pad: tap to latch (bright red) or hold (temporary), then tap drum pads to mute/unmute them (red when muted). It is dim red idle, pulsing red while any drum pad is muted, and off/inert on the instrument grid and Expanded view. Shift + drum pad no longer mutes.",
         "Column 7 rows 4–8: five green drum velocity pads, levels 127, 96 (default), 64, 32, 1 from top to bottom; tap to select and the selected pad pulses.",
@@ -804,7 +804,7 @@ def diagram_column8_views():
         "General volume: all eight rows set active track volume; row 0 turns the volume off (0 gain). The current level is light blue, rows below dim white, rows above dark. Track mute is on the right-column Mute pad (CC 59) in Pattern view.",
         "Send 1 / Send 2: all eight rows set the active track's stored send level (row 0 off, row 7 100%). Current level is light pink (Send 1) or dark purple (Send 2); rows below are dim white.",
         "Plain Left / Right cycle the three top-corner pages: 2x7 BAR (default), ARP, and SNAPSHOT (rows 1–2 of all eight columns; rows 1–2 of column 8 belong to the right group and override column 8 views/overlays); each change shows the exact page name (`BAR`, `ARP`, `SNAPSHOT`) on screen as a popup. Arrows show the page colour: white BAR, purple ARP, yellow SNAPSHOT. BAR is a 2x4 grid: row 1 cols 1–4 = bars 1–4, row 2 cols 1–4 = bars 5–8 (white inside length, playing bar green pulsing, dark past length; long press sets length).",
-        "Double (row 2 col 5) and Clear notes / Clear parameters (row 2 cols 6–7) work only on the BAR page and are dark and inert on every other page. Undo (col 7 row 3) works on every Keys subpage. ARP uses cols 1–4 for toggle/hold, rate, type and range. SNAPSHOT has two 2x4 groups of 7 snapshots: left parameter (S1–S4 row 1 cols 1–4, S5–S7 row 2 cols 1–3, yellow modulator row 2 col 4, note 74; empty dim yellow 14, stored amber 9) and right filter (S1–S4 row 1 cols 5–8, S5–S7 row 2 cols 5–7, light blue-green modulator row 2 col 8, note 78; tracks 1–8 only; empty dim pink 58, stored purple 49; active slot green 21; target pulsing red 5). Hold a group's modulator and press one stored snapshot in that group to modulate from the current settings to it over the time left in the playing pattern (jump to target when stopped); transient colours reset on release; Auto Capture Settings (row 6 col 6, default off) saves the starting settings to the next empty snapshot when modulating from unsaved settings. Long press then tap saves, tap recalls, Shift + long press then tap deletes.",
+        "Double (row 2 col 5) and Clear notes / Clear parameters (row 2 cols 6–7) work only on the BAR page and are dark and inert on every other page. Undo (col 7 row 3) works on every Keys subpage. ARP uses cols 1–4 for toggle/hold, rate, type and range. SNAPSHOT has two 2x4 groups of 7 snapshots: left parameter (S1–S4 row 1 cols 1–4, S5–S7 row 2 cols 1–3, amber modulator row 2 col 4, note 74; empty dim yellow 14, stored amber 9) and right filter (S1–S4 row 1 cols 5–8, S5–S7 row 2 cols 5–7, light blue-green modulator row 2 col 8, note 78; tracks 1–8 only; empty dim pink 58, stored purple 49; active slot green 21; target pulsing red 5). Hold a group's modulator and press one stored snapshot in that group to modulate from the current settings to it over the time left in the playing pattern (jump to target when stopped); transient colours reset on release; Auto Capture Settings (row 6 col 6, default off) saves the starting settings to the next empty snapshot when modulating from unsaved settings. Long press then tap saves, tap recalls, Shift + long press then tap deletes.",
         "64-step page: right-column CC 69 opens it in Pattern view and Keys mode (tap latches, hold is temporary; pad bright green 21 open, dim green 23 idle). Whole grid, four bars at a time: rows 1–2 = steps 1–8 and 9–16 of the first bar, then the next three bars; Up/Down switch bars 1–4 and 5–8; steps past the pattern length are dark and inert. Green = notes, dark = empty, yellow pulsing = held, white pulsing = playing. Live-recorded notes round to the nearest step; pickup before the loop start counts as step 1 and positions at or past the pattern end count as the last step. Hold an XY key and tap a step to place that note; tap with no key held toggles the last note (fallback 60 instrument / 53 drum); hold a step and press XY keys to toggle pitches; hold a step and tap a later step to sustain its notes until that step. Row launcher: Pattern view Shift+Left, right-column pads 1–8 launch that row's pattern on all eight tracks of the current bank; Right closes. Track selector: Keys mode Shift+Left, right-column pads select Keys tracks 1–8 or 9–16; Right closes; an XY active track change snaps back.",
         "The keys and drum pads keep their normal colours. On the Drum Keys page CC 59 is the Keys Mute modifier (dim red idle, bright red active, pulsing red while any drum pad is muted); it is off/inert on the instrument grid and Expanded view.",
     ], size=12.0, width=1280)
@@ -898,6 +898,201 @@ def diagram_user_settings():
     svg.save("12-user-settings.svg")
 
 
+# ---------------------------------------------------------- user guide diagrams
+
+def _user_shell(svg, active_mode, right_labels, right_colours):
+    """Clean controller shell with the active mode button highlighted."""
+    svg.rect(40, 110, 690, 750, fill=BODY, rx=28, stroke="#090c11", sw=2)
+    top = ["Up", "Down", "Left", "Right", "Session", "Scene", "Keys", "User"]
+    bx, by = 66, 136
+    for label in top:
+        fill = GREEN if label == active_mode else OFF
+        text_fill = INK if label == active_mode else "#f4f6fa"
+        button(svg, bx, by, 72, 36, label, fill=fill, text_fill=text_fill, size=10.5)
+        bx += 80
+    gx, gy, cell, gap = 90, 260, 50, 7
+    rx = gx + 8 * (cell + gap) + 18
+    for i, (label, colour) in enumerate(zip(right_labels, right_colours)):
+        fill = colour
+        text_fill = INK if fill in (WHITE, LIT, YELLOW, GREEN) else (
+            "#f4f6fa" if fill == OFF else text_for_fill(fill))
+        button(svg, rx, gy + i * 54, 102, 42, label, fill=fill,
+               text_fill=text_fill, size=9.5)
+    return gx, gy, cell, gap, rx
+
+
+def diagram_user_session():
+    svg = SVG(1400, 900, "Session (Pattern view)",
+              "Press Session. Tap a pattern pad to launch it.")
+    right_labels = ["Performance", "View", "64-step", "Mute",
+                    "Send 1", "Send 2", "Mixer", "Shift"]
+    right_colours = [DIMAMBER, DIM, DIMMINT, DIMRED,
+                     LIGHTPINK, DARKPURPLE, AMBER, WHITE]
+    gx, gy, cell, gap, rx = _user_shell(svg, "Session", right_labels, right_colours)
+    fills, labels = {}, {}
+    for col in range(8):
+        for row in range(8):
+            fills[(col, row)] = OFF
+    # Track columns hold a few patterns each.
+    for col in range(8):
+        fills[(col, 0)] = BLUE
+        fills[(col, 1)] = BLUE if col != 2 else DIMBLUE
+    fills[(0, 0)] = PURPLE        # selected track, playing pattern
+    fills[(2, 0)] = DIMBLUE       # muted track
+    fills[(2, 1)] = DIMBLUE
+    fills[(3, 1)] = DIM          # existing empty pattern
+    fills[(0, 2)] = DIM          # empty pattern on selected track
+    labels[(0, 0)] = "play"
+    labels[(0, 1)] = "notes"
+    labels[(0, 2)] = "empty"
+    draw_grid(svg, gx, gy, cell=cell, gap=gap, fills=fills, labels=labels, font=9)
+    svg.text(gx + 2, gy - 62, "Columns = tracks (1–8 or 9–16)   Rows = patterns (1–8 or 9–16)",
+             size=11.5, fill="#dce4ee", weight=700)
+    for col in range(8):
+        svg.text(gx + col * (cell + gap) + cell / 2, gy - 34, "T3 muted" if col == 2 else f"T{col + 1}",
+                 size=10.5, fill="#9aa5b5", anchor="middle", weight=700)
+    for row in range(8):
+        svg.text(gx - 12, gy + row * (cell + gap) + cell / 2 + 4, str(row + 1),
+                 size=10.5, fill="#9aa5b5", anchor="end", weight=700)
+    svg.text(gx + 2, gy + 8 * (cell + gap) + 28,
+             "Up / Down change the pattern page. Left / Right change the track bank.",
+             size=12.5, fill="#dce4ee", weight=600)
+    svg.text(gx + 2, gy + 8 * (cell + gap) + 52,
+             "The selected track's playing pattern shows purple; other patterns show their track colour.",
+             size=11.5, fill="#9aa5b5", weight=500)
+    # right side panel
+    panel(svg, 750, 110, 610, 750, "How to use Session")
+    bullets(svg, 778, 172, [
+        "Press Session to open the pattern grid.",
+        "Tap a pattern pad to launch that pattern.",
+        "Hold Shift, then tap the green pad to create and launch a new pattern.",
+        "Hold a used pattern pad, then tap an empty pad in the same column to copy it.",
+        "Tap View, then tap a bar pad to set the pattern length.",
+        "Tap the 64-step pad to edit the track step by step. Tap it again to close.",
+        "Tap Mute, Send 1, Send 2 or Mixer, then press a pad in a track column to change that track.",
+        "Hold Shift and press Left to launch a whole pattern row on all tracks of the bank.",
+        "Hold Shift and long press a pattern pad, then press it again to delete it.",
+    ], size=14, width=540, item_gap=12)
+    svg.save("user-session.svg")
+
+
+def diagram_user_scene():
+    svg = SVG(1400, 900, "Scene / Song",
+              "Press Scene. Top four rows are the 32 song slots. Bottom four rows are the scenes.")
+    right_labels = ["Performance", "View", "Label", "Mute",
+                    "Send 1", "Send 2", "Mixer", "Shift"]
+    right_colours = [DIMAMBER, DIM, PINK, DIMRED,
+                     LIGHTPINK, DARKPURPLE, AMBER, WHITE]
+    gx, gy, cell, gap, rx = _user_shell(svg, "Scene", right_labels, right_colours)
+    fills, labels = {}, {}
+    for col in range(8):
+        for row in range(8):
+            fills[(col, row)] = OFF
+    # Song slots: top four rows, slot 1 at the top-left, left to right across rows.
+    for slot in (0, 1, 2, 3):
+        fills[(slot, 0)] = WHITE if slot == 0 else PURPLE
+    # Scenes: bottom four rows, 1 at top-left of the scene half.
+    fills[(0, 4)] = GREEN
+    for col in (3, 6):
+        fills[(col, 4)] = PURPLE
+    fills[(2, 5)] = PURPLE
+    for i in range(64):
+        col, row = i % 8, i // 8
+        if row < 4:
+            labels[(col, row)] = f"S{row * 8 + col + 1}"
+        else:
+            labels[(col, row)] = str((row - 4) * 8 + col + 1)
+    draw_grid(svg, gx, gy, cell=cell, gap=gap, fills=fills, labels=labels, font=8.5)
+    svg.text(gx + 2, gy - 62, "Top 4 rows = song slots (slot 1 top-left, across rows)   Bottom 4 rows = scenes",
+             size=11.5, fill="#dce4ee", weight=700)
+    svg.text(gx + 2, gy + 8 * (cell + gap) + 28,
+             "Left / Right change the scene page. Song slots follow their scene's colour.",
+             size=12.5, fill="#dce4ee", weight=600)
+    svg.text(gx + 2, gy + 8 * (cell + gap) + 52,
+             "White pulsing slot = song playhead. Green = current scene. Purple = other used scenes.",
+             size=11.5, fill="#9aa5b5", weight=500)
+    panel(svg, 750, 110, 610, 750, "How to use Scene / Song")
+    bullets(svg, 778, 172, [
+        "Press Scene to open scenes and the song.",
+        "Tap a used scene pad to play and loop it. Cues wait for the scene launch timing.",
+        "Tap a used song slot to play the song from that slot.",
+        "Hold a scene pad, then tap the next free song slot to add it to the song.",
+        "Hold Scene and tap an empty scene pad to save the current scene there.",
+        "Left / Right change the scene page (scenes 1–32, 33–64, 65–96, 97–99).",
+        "Hold Label, then tap a scene or song slot to change its colour label.",
+        "Hold Shift and long press a scene or song slot, then press it again to delete it.",
+        "Scene order (ascending or descending) is set in User settings.",
+    ], size=14, width=540, item_gap=12)
+    svg.save("user-scene.svg")
+
+
+def diagram_user_keys():
+    svg = SVG(1400, 920, "Keys mode",
+              "Press Keys. Play notes on the pads. Left / Right choose the top page.")
+    right_labels = ["Performance", "View", "64-step", "Mute",
+                    "Send 1", "Send 2", "Mixer", "Shift"]
+    right_colours = [DIMAMBER, DIM, DIMMINT, OFF,
+                     LIGHTPINK, DARKPURPLE, AMBER, WHITE]
+    gx, gy, cell, gap, rx = _user_shell(svg, "Keys", right_labels, right_colours)
+    fills, labels = {}, {}
+    for col in range(8):
+        for row in range(8):
+            fills[(col, row)] = OFF
+    # Top BAR page: bars 1-4 on row 1, bars 5-8 on row 2, then Double and Clear pads.
+    for col in range(4):
+        fills[(col, 0)] = WHITE
+    fills[(1, 0)] = GREEN
+    fills[(4, 1)] = MINT
+    fills[(5, 1)] = DIMAMBER
+    fills[(6, 1)] = DIMAMBER
+    labels[(0, 0)] = "B1"
+    labels[(1, 0)] = "B2"
+    labels[(2, 0)] = "B3"
+    labels[(3, 0)] = "B4"
+    for col in range(4):
+        labels[(col, 1)] = f"B{col + 5}"
+    labels[(4, 1)] = "double"
+    labels[(5, 1)] = "clear\nnotes"
+    labels[(6, 1)] = "clear\nparams"
+    # Undo and pitch bend in column 7.
+    fills[(6, 2)] = RED
+    labels[(6, 2)] = "undo"
+    fills[(6, 6)] = GREEN
+    fills[(6, 7)] = GREEN
+    labels[(6, 6)] = "bend\nup"
+    labels[(6, 7)] = "bend\ndown"
+    # Bottom-left 6x6 note grid.
+    for col in range(6):
+        for row in range(2, 8):
+            fills[(col, row)] = WHITE
+    fills[(0, 7)] = BLUE
+    labels[(0, 7)] = "root"
+    draw_grid(svg, gx, gy, cell=cell, gap=gap, fills=fills, labels=labels, font=8.5)
+    svg.text(gx + 2, gy - 62,
+             "Top pages (BAR shown): press Left / Right for BAR, ARP and SNAPSHOT",
+             size=11.5, fill="#dce4ee", weight=700)
+    svg.text(gx + 2, gy + 8 * (cell + gap) + 28,
+             "Bottom-left 6 × 6 = notes. Column 8 (rightmost pad column) is blank by default.",
+             size=12.5, fill="#dce4ee", weight=600)
+    svg.text(gx + 2, gy + 8 * (cell + gap) + 52,
+             "Pitch bend pads sit beside the notes. On a drum track they become velocity pads.",
+             size=11.5, fill="#9aa5b5", weight=500)
+    panel(svg, 750, 110, 610, 770, "How to use Keys")
+    bullets(svg, 778, 172, [
+        "Press Keys to play the active track.",
+        "Press Keys again on an instrument track for the full 8 × 8 note grid (Expanded view).",
+        "Up / Down change the octave.",
+        "Left / Right choose the top page: BAR (default), ARP or SNAPSHOT.",
+        "BAR: long press a bar pad to set the pattern length. Double and Clear notes / Clear parameters are on this page. Undo works on every page.",
+        "ARP: switch the arpeggiator on or off, hold notes, and change rate, type and range.",
+        "SNAPSHOT: tap a stored pad to recall it, long press then press again to save, hold Shift and long press then press again to delete. Hold the amber pad (parameters) or light blue-green pad (filters) and tap a stored snapshot to morph to it.",
+        "Hold Shift and press Left to choose a track. Hold Shift and press Right to change the column 8 view.",
+        "Tap View to launch patterns from column 8. Tap the 64-step pad to edit the track step by step.",
+        "On a drum track the pads become drum pads. Tap a velocity pad in column 7 to set hit strength; tap Mute, then a drum pad to mute it.",
+    ], size=12.6, width=540, item_gap=9)
+    svg.save("user-keys.svg")
+
+
 def render_pngs():
     chrome = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
     if not chrome:
@@ -937,6 +1132,9 @@ def main():
     diagram_keys_drum()
     diagram_column8_views()
     diagram_user_settings()
+    diagram_user_session()
+    diagram_user_scene()
+    diagram_user_keys()
     render_pngs()
 
 

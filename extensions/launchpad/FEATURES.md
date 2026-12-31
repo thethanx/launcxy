@@ -244,7 +244,7 @@ notes.
 - SNAPSHOT page: two 2x4 groups across rows 1 and 2 of all eight columns.
   Left group = 7 parameter (synth) snapshots for all 16 tracks: row 1 columns
   1 to 4 = slots 1 to 4, row 2 columns 1 to 3 = slots 5 to 7, and row 2 column
-  4 (row_up 6 column 3, note 74) = bright yellow modulator for parameters.
+  4 (row_up 6 column 3, note 74) = bright amber modulator for parameters.
   Right group = 7 filter snapshots for tracks 1 to 8 only (tracks 9 to 16 show
   a dark group): row 1 columns 5 to 8 = slots 1 to 4, row 2 columns 5 to 7 =
   slots 5 to 7, and row 2 column 8 (row_up 6 column 7, note 78) = bright light
