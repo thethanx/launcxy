@@ -38,6 +38,23 @@ Press **Keys** to play the active track. Left and Right choose the top page:
 **BAR**, **ARP** or **SNAPSHOT**. Press Keys again for the full 8 × 8 note
 grid. On a drum track the pads become drum pads.
 
+### 64-step page (sequencer)
+
+![64-step page](guide-assets/user-sequencer.png)
+
+Open it with the **64-step** pad in Session or Keys mode. Each pad is one
+step. Tap a step to turn its notes off or on. Hold a step, then tap a later
+step to set its note length. Tap the 64-step pad again to close.
+
+### Performance page
+
+![Performance page](guide-assets/user-performance.png)
+
+Tap the **Performance** pad at the top of the right column to open it. Hold
+pads in the bottom three rows for punch-in effects, or in the middle three
+rows for tape keys. Hold a pink or purple pad at the top to set a track's send
+to maximum.
+
 **Launchpad Pro MK3:** the same functions are on labelled buttons. Setup opens
 User settings, Custom opens Performance, and the Track Controls buttons work
 Mute, Volume, Sends (Send 1) and Device/Tempo (Send 2). Play and Record run

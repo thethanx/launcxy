@@ -1093,6 +1093,126 @@ def diagram_user_keys():
     svg.save("user-keys.svg")
 
 
+def _guide_top_right(svg, mode_labels, right_labels, right_colours, active_modes=(), gx=90):
+    """Dark controller body with plain top and right buttons for user diagrams."""
+    svg.rect(40, 110, 690, 750, fill=BODY, rx=28, stroke="#090c11", sw=2)
+    top = ["Up", "Down", "Left", "Right", "Session", "Scene", "Keys", "User"]
+    for i, label in enumerate(top):
+        fill = GREEN if label in active_modes else OFF
+        text_fill = INK if fill == GREEN else "#f4f6fa"
+        button(svg, 66 + i * 80, 136, 72, 36, label, fill=fill,
+               text_fill=text_fill, size=10.5)
+    gy, cell, gap = 260, 50, 7
+    rx = gx + 8 * (cell + gap) + 18
+    for i, (label, colour) in enumerate(zip(right_labels, right_colours)):
+        text_fill = INK if colour in (WHITE, LIT, YELLOW, GREEN) else (
+            "#f4f6fa" if colour == OFF else text_for_fill(colour))
+        button(svg, rx, gy + i * 54, 102, 42, label, fill=colour,
+               text_fill=text_fill, size=9.5)
+    return gx, gy, cell, gap, rx
+
+
+def diagram_user_sequencer():
+    svg = SVG(1400, 900, "64-step page (sequencer)",
+              "Open it with the 64-step pad in Session or Keys mode. Tap the pad again to close.")
+    right_labels = ["Performance", "View", "64-step", "Mute",
+                    "Send 1", "Send 2", "Mixer", "Shift"]
+    right_colours = [DIMAMBER, OFF, GREEN, OFF, OFF, OFF, OFF, WHITE]
+    gx, gy, cell, gap, rx = _guide_top_right(
+        svg, None, right_labels, right_colours, active_modes=("Up", "Down"))
+    fills, labels = {}, {}
+    for col in range(8):
+        for row in range(8):
+            fills[(col, row)] = OFF
+    # Bar 1 and bar 2 have notes; bars 3 and 4 are past the pattern length.
+    fills[(0, 0)] = GREEN
+    fills[(2, 0)] = YELLOW
+    fills[(3, 0)] = WHITE
+    fills[(4, 0)] = LIT
+    labels[(0, 0)] = "note"
+    labels[(2, 0)] = "held"
+    labels[(3, 0)] = "play"
+    fills[(0, 1)] = GREEN
+    for col in (0, 1, 5):
+        fills[(col, 2)] = GREEN
+    fills[(6, 3)] = GREEN
+    draw_grid(svg, gx, gy, cell=cell, gap=gap, fills=fills, labels=labels, font=8.5)
+    svg.text(gx + 2, gy - 62,
+             "Each pad is one step. A bar takes two rows: steps 1–8, then 9–16.",
+             size=11.5, fill="#dce4ee", weight=700)
+    for col in range(8):
+        svg.text(gx + col * (cell + gap) + cell / 2, gy - 26, f"Step {col + 1}",
+                 size=9.5, fill="#9aa5b5", anchor="middle", weight=700)
+    for row in range(0, 8, 2):
+        svg.text(gx - 12, gy + row * (cell + gap) + cell + 4, f"Bar {row // 2 + 1}",
+                 size=10, fill="#9aa5b5", anchor="end", weight=700)
+    svg.text(gx + 2, gy + 8 * (cell + gap) + 28,
+             "Up / Down switch bars 1–4 and bars 5–8. Steps past the pattern length are dark.",
+             size=12, fill="#dce4ee", weight=600)
+    svg.text(gx + 2, gy + 8 * (cell + gap) + 52,
+             "Green = notes. Dark = empty. Yellow pulsing = held step. White pulsing = playing step.",
+             size=11, fill="#9aa5b5", weight=500)
+    panel(svg, 750, 110, 610, 750, "How to use the 64-step page")
+    bullets(svg, 778, 172, [
+        "Open it with the 64-step pad in Session or Keys mode. Tap the pad again to close.",
+        "The grid shows four bars at a time. Up / Down switch between bars 1–4 and bars 5–8.",
+        "Tap a step with notes to turn them off. Tap it again to put them back on.",
+        "Tap an empty step to add the last note you played on the track.",
+        "Hold a key on the OP-XY and tap a step to add or remove that note.",
+        "Hold a step, then tap a later step to set how long its notes last.",
+        "In Session it edits the track selected on the OP-XY. In Keys mode it edits the Keys track.",
+        "Every edit can be undone.",
+    ], size=13.4, width=540, item_gap=12)
+    svg.save("user-sequencer.svg")
+
+
+def diagram_user_performance():
+    svg = SVG(1400, 900, "Performance page",
+              "Tap the Performance pad at the top of the right column to open it. Tap it again to leave.")
+    right_labels = ["Performance", "View", "64-step", "Mute",
+                    "Send 1", "Send 2", "Mixer", "Shift"]
+    right_colours = [AMBER, OFF, OFF, OFF, OFF, OFF, OFF, WHITE]
+    gx, gy, cell, gap, rx = _guide_top_right(
+        svg, None, right_labels, right_colours, active_modes=(), gx=118)
+    # Session shows amber while the Performance page is open.
+    button(svg, 66 + 4 * 80, 136, 72, 36, "Session", fill=AMBER,
+           text_fill="#ffffff", size=10.5)
+    fills, labels = {}, {}
+    for col in range(8):
+        fills[(col, 0)] = PINK
+        fills[(col, 1)] = PURPLE
+        for row in (2, 3, 4):
+            fills[(col, row)] = BLUE
+        for row in (5, 6, 7):
+            fills[(col, row)] = RED if col < 4 else AMBER
+    draw_grid(svg, gx, gy, cell=cell, gap=gap, fills=fills, labels=labels, font=9)
+    svg.text(gx + 2, gy - 62,
+             "Each column is a track. Hold pads to play effects or keys.",
+             size=11.5, fill="#dce4ee", weight=700)
+    for col in range(8):
+        svg.text(gx + col * (cell + gap) + cell / 2, gy - 26, f"T{col + 1}",
+                 size=10, fill="#9aa5b5", anchor="middle", weight=700)
+    for label, row in [("Sends", 1), ("Tape keys", 3), ("Punch-in FX", 6)]:
+        svg.text(gx - 12, gy + row * (cell + gap) + cell / 2 + 4, label,
+                 size=10, fill="#9aa5b5", anchor="end", weight=700)
+    svg.text(gx + 2, gy + 8 * (cell + gap) + 28,
+             "Top 2 rows = send holds. Middle 3 rows = tape keys. Bottom 3 rows = punch-in effects.",
+             size=12, fill="#dce4ee", weight=600)
+    svg.text(gx + 2, gy + 8 * (cell + gap) + 52,
+             "Punch-in effects: left 12 red for drums, right 12 amber for instruments.",
+             size=11, fill="#9aa5b5", weight=500)
+    panel(svg, 750, 110, 610, 750, "How to use the Performance page")
+    bullets(svg, 778, 172, [
+        "Tap the Performance pad at the top of the right column to keep the page open. Hold it to open only while held. Tap it again to leave.",
+        "Bottom three rows: 24 punch-in effects. The left 12 are for drums (red). The right 12 are for instruments (amber). Hold pads to run them. Hold several pads at once to combine them.",
+        "Middle three rows: 24 tape keys. Hold a pad to play its note.",
+        "Top two rows: sends for tracks 1–8. Hold a pink pad to set that track's Send 1 to maximum. Hold a purple pad for Send 2. Release to restore the previous level.",
+        "Held pads pulse and turn white while they sound.",
+        "The Session button shows amber while the Performance page is open.",
+    ], size=13.4, width=540, item_gap=13)
+    svg.save("user-performance.svg")
+
+
 def render_pngs():
     chrome = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
     if not chrome:
@@ -1135,6 +1255,8 @@ def main():
     diagram_user_session()
     diagram_user_scene()
     diagram_user_keys()
+    diagram_user_sequencer()
+    diagram_user_performance()
     render_pngs()
 
 

@@ -627,8 +627,9 @@ you change a term.
 - Edit this file (`GUIDE.md`) for text changes. Sections use plain Markdown.
 - Edit `guide_diagrams.py` to change a diagram layout, label or color. Run it
   with Python 3 to regenerate all SVG and PNG files in `guide-assets/`. The
-  simple user guide is [USER_GUIDE.md](USER_GUIDE.md); its three mode diagrams
-  are `user-session`, `user-scene` and `user-keys` in `guide-assets/`.
+  simple user guide is [USER_GUIDE.md](USER_GUIDE.md); its diagrams are
+  `user-session`, `user-scene`, `user-keys`, `user-sequencer` and
+  `user-performance` in `guide-assets/`.
 - The diagrams are grouped by feature, so adding a mode or control only needs
   one section and one diagram change.
 - Keep the naming in [Naming choices](#naming-choices) in sync with the rest of
