@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="820" viewBox="0 0 1320 820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#586574"/></marker></defs>
+<rect width="1320" height="820" fill="#ffffff"/>
+<text x="36" y="46" font-size="26" fill="#1b2430" text-anchor="start" font-weight="800">User settings mode</text>
+<text x="36" y="72" font-size="14" fill="#586574" text-anchor="start" font-weight="500">Press User to open. Pads set root, scale, Brain, custom scale, quantization, length and order.</text>
+<rect x="70" y="175" width="48" height="48" fill="#6c46f5" rx="9"/>
+<text x="94.0" y="201.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">C#</text>
+<rect x="125" y="175" width="48" height="48" fill="#6c46f5" rx="9"/>
+<text x="149.0" y="201.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">D#</text>
+<rect x="180" y="175" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="235" y="175" width="48" height="48" fill="#6c46f5" rx="9"/>
+<text x="259.0" y="201.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">F#</text>
+<rect x="290" y="175" width="48" height="48" fill="#6c46f5" rx="9"/>
+<text x="314.0" y="201.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">G#</text>
+<rect x="345" y="175" width="48" height="48" fill="#6c46f5" rx="9"/>
+<text x="369.0" y="201.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">A#</text>
+<rect x="400" y="175" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="455" y="175" width="48" height="48" fill="#ff5a1f" rx="9"/>
+<text x="479.0" y="201.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">Brain</text>
+<rect x="70" y="230" width="48" height="48" fill="#f6f8fb" rx="9"/>
+<text x="94.0" y="256.89" font-size="8.5" fill="#1b2430" text-anchor="middle" font-weight="700">C</text>
+<rect x="125" y="230" width="48" height="48" fill="#f6f8fb" rx="9"/>
+<text x="149.0" y="256.89" font-size="8.5" fill="#1b2430" text-anchor="middle" font-weight="700">D</text>
+<rect x="180" y="230" width="48" height="48" fill="#f6f8fb" rx="9"/>
+<text x="204.0" y="256.89" font-size="8.5" fill="#1b2430" text-anchor="middle" font-weight="700">E</text>
+<rect x="235" y="230" width="48" height="48" fill="#f6f8fb" rx="9"/>
+<text x="259.0" y="256.89" font-size="8.5" fill="#1b2430" text-anchor="middle" font-weight="700">F</text>
+<rect x="290" y="230" width="48" height="48" fill="#f6f8fb" rx="9"/>
+<text x="314.0" y="256.89" font-size="8.5" fill="#1b2430" text-anchor="middle" font-weight="700">G</text>
+<rect x="345" y="230" width="48" height="48" fill="#f6f8fb" rx="9"/>
+<text x="369.0" y="256.89" font-size="8.5" fill="#1b2430" text-anchor="middle" font-weight="700">A</text>
+<rect x="400" y="230" width="48" height="48" fill="#f6f8fb" rx="9"/>
+<text x="424.0" y="256.89" font-size="8.5" fill="#1b2430" text-anchor="middle" font-weight="700">B</text>
+<rect x="455" y="230" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="70" y="285" width="48" height="48" fill="#00a6ff" rx="9"/>
+<text x="94.0" y="311.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">chromatic</text>
+<rect x="125" y="285" width="48" height="48" fill="#00a6ff" rx="9"/>
+<text x="149.0" y="311.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">major</text>
+<rect x="180" y="285" width="48" height="48" fill="#00a6ff" rx="9"/>
+<text x="204.0" y="311.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">dorian</text>
+<rect x="235" y="285" width="48" height="48" fill="#00a6ff" rx="9"/>
+<text x="259.0" y="311.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">phrygian</text>
+<rect x="290" y="285" width="48" height="48" fill="#00a6ff" rx="9"/>
+<text x="314.0" y="311.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">lydian</text>
+<rect x="345" y="285" width="48" height="48" fill="#00a6ff" rx="9"/>
+<text x="369.0" y="311.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">mixolydian</text>
+<rect x="400" y="285" width="48" height="48" fill="#00a6ff" rx="9"/>
+<text x="424.0" y="311.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">minor</text>
+<rect x="455" y="285" width="48" height="48" fill="#00a6ff" rx="9"/>
+<text x="479.0" y="311.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">locrian</text>
+<rect x="70" y="340" width="48" height="48" fill="#12c46b" rx="9"/>
+<text x="94.0" y="366.89" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">custom</text>
+<rect x="125" y="340" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="149.0" y="366.89" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">slot 1</text>
+<rect x="180" y="340" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="204.0" y="366.89" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">slot 2</text>
+<rect x="235" y="340" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="259.0" y="366.89" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">slot 3</text>
+<rect x="290" y="340" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="314.0" y="366.89" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">slot 4</text>
+<rect x="345" y="340" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="369.0" y="366.89" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">slot 5</text>
+<rect x="400" y="340" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="424.0" y="366.89" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">slot 6</text>
+<rect x="455" y="340" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="479.0" y="366.89" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">slot 7</text>
+<rect x="70" y="395" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="125" y="395" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="180" y="395" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="235" y="395" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="290" y="395" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="345" y="395" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="400" y="395" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="455" y="395" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="70" y="450" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="94.0" y="472.0025" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">launch</text>
+<text x="94.0" y="481.7775" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">quant</text>
+<rect x="125" y="450" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="149.0" y="472.0025" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">new pat</text>
+<text x="149.0" y="481.7775" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">length</text>
+<rect x="180" y="450" width="48" height="48" fill="#12c46b" rx="9"/>
+<text x="204.0" y="472.0025" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">long</text>
+<text x="204.0" y="481.7775" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="700">press</text>
+<rect x="235" y="450" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="259.0" y="472.0025" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">scene</text>
+<text x="259.0" y="481.7775" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">quant</text>
+<rect x="290" y="450" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="314.0" y="472.0025" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">scene</text>
+<text x="314.0" y="481.7775" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">order</text>
+<rect x="345" y="450" width="48" height="48" fill="#8a94a3" rx="9"/>
+<text x="369.0" y="472.0025" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">auto</text>
+<text x="369.0" y="481.7775" font-size="8.5" fill="#101820" text-anchor="middle" font-weight="700">capture</text>
+<rect x="400" y="450" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="455" y="450" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="70" y="505" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="125" y="505" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="180" y="505" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="235" y="505" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="290" y="505" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="345" y="505" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="400" y="505" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="455" y="505" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="70" y="560" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="125" y="560" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="180" y="560" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="235" y="560" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="290" y="560" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="345" y="560" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="400" y="560" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<rect x="455" y="560" width="48" height="48" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="286.5" y="163" font-size="12" fill="#586574" text-anchor="middle" font-weight="600">8 × 8 settings grid · rows 1 to 8 top to bottom</text>
+<text x="58" y="203.0" font-size="10.5" fill="#586574" text-anchor="end" font-weight="700">Row 1</text>
+<text x="58" y="258.0" font-size="10.5" fill="#586574" text-anchor="end" font-weight="700">Row 2</text>
+<text x="58" y="313.0" font-size="10.5" fill="#586574" text-anchor="end" font-weight="700">Row 3</text>
+<text x="58" y="368.0" font-size="10.5" fill="#586574" text-anchor="end" font-weight="700">Row 4</text>
+<text x="58" y="478.0" font-size="10.5" fill="#586574" text-anchor="end" font-weight="700">Row 6</text>
+<rect x="560" y="120" width="720" height="650" fill="#f4f6f9" rx="18" stroke="#d6dce5" stroke-width="1.5"/>
+<text x="582" y="154" font-size="17" fill="#1b2430" text-anchor="start" font-weight="800">Settings</text>
+<circle cx="590" cy="174" r="3" fill="#00a6ff"/>
+<text x="602" y="178" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Rows 1–2: root keys (sharps above their naturals) and Brain. Keys outside the chosen key/scale are</text>
+<text x="602" y="194.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">dimmed. Press a key to set root; Brain replaces both root and scale.</text>
+<circle cx="590" cy="215.0" r="3" fill="#00a6ff"/>
+<text x="602" y="219.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 3: scales — chromatic, major, dorian, phrygian, lydian, mixolydian, minor, locrian.</text>
+<circle cx="590" cy="239.5" r="3" fill="#00a6ff"/>
+<text x="602" y="243.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 4, pad 1: custom scale, below chromatic. Tap to select; hold to edit the 12-note keyboard (root</text>
+<text x="602" y="260.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">stays on).</text>
+<circle cx="590" cy="280.5" r="3" fill="#00a6ff"/>
+<text x="602" y="284.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 4, pads 2–8: custom scale save slots. Hold for the long press time until it flashes, press again</text>
+<text x="602" y="301.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">to save, any other pad cancels; tap a saved slot to recall. Shift + long press a saved slot until it</text>
+<text x="602" y="317.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">pulses red, then press again to delete.</text>
+<circle cx="590" cy="338.0" r="3" fill="#00a6ff"/>
+<text x="602" y="342.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 6, pad 1: launch quantization. Cycles off, 1/32, 1/16, 1/8, 1/4, 1/2, 1 bar, 2–8 bars, pattern.</text>
+<circle cx="590" cy="362.5" r="3" fill="#00a6ff"/>
+<text x="602" y="366.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 6, pad 2: new pattern length. Cycles 1 to 8 bars (default 1).</text>
+<circle cx="590" cy="387.0" r="3" fill="#00a6ff"/>
+<text x="602" y="391.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 6, pad 3: long press time. Cycles short 150 ms, medium 250 ms, long 350 ms (default).</text>
+<circle cx="590" cy="411.5" r="3" fill="#00a6ff"/>
+<text x="602" y="415.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 6, pad 4: scene launch quantization. Uses the same choices as launch quantization, including 2–8</text>
+<text x="602" y="432.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">bars.</text>
+<circle cx="590" cy="452.5" r="3" fill="#00a6ff"/>
+<text x="602" y="456.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 6, pad 5: scene order. Descending (default, purple) or ascending (light blue).</text>
+<circle cx="590" cy="477.0" r="3" fill="#00a6ff"/>
+<text x="602" y="481.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 6, pad 6: Auto Capture Settings. Off (default, dim white) or on (green); saves the starting</text>
+<text x="602" y="497.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">settings to the next empty snapshot when modulating from unsaved settings.</text>
+<circle cx="590" cy="518.0" r="3" fill="#00a6ff"/>
+<text x="602" y="522.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Row 6, pad 7: dark. The old Keys layout setting is removed; Keys mode always starts on the Keys</text>
+<text x="602" y="538.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">page.</text>
+<circle cx="590" cy="559.0" r="3" fill="#00a6ff"/>
+<text x="602" y="563.0" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">Other pads are dark. Settings save in the LAUNCXY settings on the OP-XY. A short popup on the OP-</text>
+<text x="602" y="579.5" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="500">XY screen shows the new setting.</text>
+<text x="586" y="624.0" font-size="16" fill="#1b2430" text-anchor="start" font-weight="800">Defaults</text>
+<text x="602" y="640.6800000000001" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Root C · scale chromatic · Brain off · launch quantization 1/32 · new pattern length 1 bar</text>
+<text x="602" y="658.08" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Long press long (350 ms) · scene launch quantization 1/32 · scene order descending</text>
+<text x="602" y="675.48" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">LAUNCXY is on by default. The enable setting has no Launchpad pad now.</text>
+<rect x="586" y="749.0" width="75.52000000000001" height="24" fill="#ff5a1f" rx="12"/>
+<text x="623.76" y="765.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">Brain on</text>
+<rect x="700" y="749.0" width="128.98000000000002" height="24" fill="#12c46b" rx="12"/>
+<text x="764.49" y="765.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">Custom / selected</text>
+<rect x="884" y="749.0" width="128.98000000000002" height="24" fill="#00a6ff" rx="12"/>
+<text x="948.49" y="765.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">Scale / value pad</text>
+<rect x="1070" y="749.0" width="87.4" height="24" fill="#6c46f5" rx="12"/>
+<text x="1113.7" y="765.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">Black keys</text>
+</svg>

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d11">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>LAUNCXY - Launchpad Emulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1><span id="modelTitle">Launchpad Pro MK3</span> <span>Emulator</span></h1>
+      <p class="subtitle">LAUNCXY: virtual Launchpad Pro MK3 / Mini MK3 for the OP-XY. LEDs are emulated locally and settings/snapshots are saved per project in this browser. Optional Web MIDI sends physical pad and button input to a real OP-XY. Works with touchscreens for phone use.</p>
+    </div>
+    <div class="topbar-actions">
+      <label class="inline-field">Model
+        <select id="modelSelect">
+          <option value="pro" selected>Launchpad Pro MK3</option>
+          <option value="mini">Launchpad Mini MK3</option>
+        </select>
+      </label>
+      <span id="statusPill" class="status-pill">Pattern view</span>
+      <button id="resetButton" class="btn ghost" type="button">Reset emulator</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="left-column" aria-label="Launchpad">
+      <div class="status-strip" id="statusStrip"></div>
+      <div class="launchpad-wrap">
+        <div class="launchpad pro" id="launchpad">
+          <div id="keysPagePopup" class="keys-page-popup" hidden></div>
+          <div class="pro-top-row" id="proTopRow" aria-label="Pro top row buttons" hidden></div>
+          <div class="top-buttons" id="topButtons" aria-label="Top buttons"></div>
+          <div class="launchpad-main">
+            <div class="left-buttons" id="proLeftButtons" aria-label="Pro left column buttons" hidden></div>
+            <div class="center-column">
+              <div class="grid" id="grid" aria-label="8x8 pad grid"></div>
+              <div class="pro-bottom" id="proBottom" aria-label="Pro bottom rows" hidden>
+                <div class="pro-bottom-row pro-track-select" id="proTrackSelect" aria-label="Track Select 1-8"></div>
+                <div class="pro-bottom-row pro-track-controls" id="proTrackControls" aria-label="Track Controls 1-8"></div>
+              </div>
+            </div>
+            <div class="right-buttons" id="rightButtons" aria-label="Right column buttons"></div>
+          </div>
+        </div>
+        <div class="under-pad">
+          <div class="legend" id="paletteLegend"></div>
+          <p class="hint" id="modeHint">LAUNCXY: tap or click a pad or button. Hold times follow the selected long-press time (default 350 ms). For Web MIDI, connect the OP-XY by USB and leave MTP mode on the OP-XY; on a phone use Chrome (Android) on a secure page.</p>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right-column panels" aria-label="Controls and status">
+      <section class="panel" id="midiPanel">
+        <h2>Web MIDI to OP-XY</h2>
+        <p class="note">Sends virtual Launchpad input to the selected MIDI output. On Mini MK3: grid notes 11-88 (velocity 127), top CCs 91-98 and right column CCs 89/79/69/59/49/39/29/19. On Pro MK3: grid notes 11-88 with the Pro pad velocity, top row CCs 90-99, left column CCs 80/70/60/50/40/30/20/10, right column CCs 89/79/69/59/49/39/29/19, Track Select CCs 101-108 and Track Controls CCs 1-8. The extension firmware translates these physical Pro CCs and uses the note velocities. Allow MIDI when Chrome asks. If the OP-XY shows as OP-XY Disk on the computer, it is in MTP mode and has no USB MIDI: on the OP-XY press COM, then M4, then M4 again to eject, reload this page, and click Connect MIDI. LEDs are not streamed back from the OP-XY. Incoming note messages on the Input act as held XY keys: they set the last-note memory, count as held notes on the XY target track, and toggle that pitch on a step pressed on the 64-step page.</p>
+        <div class="row">
+          <button id="midiConnect" class="btn" type="button">Connect MIDI</button>
+          <label class="inline-field">Output
+            <select id="midiOutput"></select>
+          </label>
+        </div>
+        <div class="row">
+          <label class="inline-field">Input (log + held notes)
+            <select id="midiInput"></select>
+          </label>
+          <span id="midiStatus" class="mini-status">Disconnected</span>
+        </div>
+        <div class="midi-help" id="midiHelp" hidden></div>
+        <div class="log-box" id="midiLog" aria-label="MIDI log"></div>
+      </section>
+
+      <section class="panel" id="transportPanel">
+        <h2>Transport, Track &amp; Timing</h2>
+        <div class="row wrap">
+          <button id="playButton" class="btn" type="button">Play</button>
+          <button id="recButton" class="btn" type="button" aria-pressed="false">REC</button>
+          <label class="inline-field">BPM
+            <input id="bpmInput" type="number" min="20" max="300" step="1" value="120">
+          </label>
+          <label class="inline-field">Hold time
+            <select id="holdSelect">
+              <option value="150">150 ms (short)</option>
+              <option value="250">250 ms (medium)</option>
+              <option value="350" selected>350 ms (long)</option>
+            </select>
+          </label>
+        </div>
+        <div class="row wrap">
+          <label class="inline-field">Active track
+            <select id="trackSelect"></select>
+          </label>
+          <label class="check"><input id="drumCheck" type="checkbox"> Drum track</label>
+          <label class="inline-field">New pattern bars
+            <select id="newBarsSelect">
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+            </select>
+          </label>
+        </div>
+        <div class="row wrap">
+          <label class="inline-field">Scene quant
+            <select id="sceneQuantSelect"></select>
+          </label>
+          <span class="mini-status">Scene and song cues wait for the next grid line.</span>
+        </div>
+        <div class="row wrap">
+          <label class="inline-field">Pro pad velocity
+            <input id="padVelocity" type="range" min="1" max="127" step="1" value="100">
+            <span id="padVelocityVal" class="mini-status">100</span>
+          </label>
+          <span class="mini-status">Pro: live note velocity; Mini: fixed row velocity.</span>
+        </div>
+        <div class="kv-grid">
+          <div><span>Mode</span><b id="kvMode">Pattern</b></div>
+          <div><span>Active track</span><b id="kvTrack">T1</b></div>
+          <div><span>Current pattern</span><b id="kvPattern">P1</b></div>
+          <div><span>Length</span><b id="kvLength">2 bars</b></div>
+          <div><span>Playing bar</span><b id="kvPlayingBar">-</b></div>
+          <div><span>Shift</span><b id="kvShift">up</b></div>
+          <div><span>Position</span><b id="kvPosition">0.0</b></div>
+          <div><span>Mutes</span><b id="kvMutes">none</b></div>
+        </div>
+      </section>
+
+      <section class="panel" id="filterPanel">
+        <h2>Filter (live) &amp; Snapshots</h2>
+        <div class="row wrap">
+          <label class="check"><input id="filterOn" type="checkbox"> On</label>
+          <label class="inline-field">Type
+            <select id="filterType"></select>
+          </label>
+          <span id="filterTrackNote" class="mini-status"></span>
+        </div>
+        <div id="filterSliders" class="sliders"></div>
+        <div class="transition-block">
+          <div class="row between">
+            <span>Snapshot transition</span>
+            <span id="transitionLabel" class="mini-status">idle</span>
+          </div>
+          <div class="progress"><div id="transitionBar" class="progress-fill"></div></div>
+        </div>
+        <p class="note">The combined <b>SNAPSHOT</b> page has two 2x4 groups across rows 6 and 7. The right group (columns 4-7) holds 7 filter snapshots on tracks 1-8, 7 tape mix level snapshots on track 14, 7 FX I send level snapshots on track 15 and 7 FX II send level snapshots on track 16: S1-S4 are row 7 columns 4-7, S5-S7 are row 6 columns 4-6, and the modulator is at row 2 column 8 (row 6 column 7, note 78): <b>light blue-green</b> for filters and <b>light blue</b> for level snapshots. The left group (columns 0-3) holds 7 parameter (synth) snapshots for all 16 tracks: S1-S4 are row 7 columns 0-3, S5-S7 are row 6 columns 0-2, and the <b>bright yellow modulator</b> is at row 2 column 4 (row 6 column 3, note 74). Empty parameter snapshots are dim yellow (14), stored ones amber (9); empty filter snapshots are dim pink (58), stored ones purple (49); empty level snapshots are dim white (1), stored ones light blue (37). Hold a modulator pad and press one stored snapshot in its group to modulate from the current settings to that snapshot over the time left in the playing pattern. The target pulses red while modulating; the active snapshot is always green, and transient colours reset when the modulator is released. Auto Capture Settings (settings row 6 column 6, row_up 2 column 5, default off) saves the starting settings to the next empty snapshot when modulating from unsaved settings.</p>
+      </section>
+
+      <section class="panel" id="synthPanel">
+        <h2>Synth Params &amp; Snapshots</h2>
+        <div id="synthSliders" class="sliders compact"></div>
+        <p class="note">Parameter snapshots are the left 2x4 group of the combined SNAPSHOT page (7 slots, row 2 column 4 yellow modulator) and work on all 16 tracks. Eight synth parameter sliders are in this panel.</p>
+      </section>
+
+      <section class="panel" id="seqPanel">
+        <h2>Sequencer &amp; 64-Step Page</h2>
+        <div class="seq-controls">
+          <span class="mini-status" id="seqPageNote">CC 69 (Mini) or Pro Steps CC 79 opens the 64-step page in Pattern view and Keys mode</span>
+        </div>
+        <div class="seq-summary" id="seqSummary"></div>
+        <div class="seq-controls">
+          <label class="inline-field">XY key
+            <input id="xyKeyInput" type="number" min="0" max="127" step="1" value="60">
+          </label>
+          <button id="xyKeyHold" class="btn" type="button">Hold XY key</button>
+          <span class="mini-status">or hold a pad and press A W S E D F T G Y H U J K</span>
+        </div>
+        <div class="seq-grid-wrap">
+          <div class="seq-row-label" id="seqPlayingLabel">Playing bar</div>
+          <div class="seq-grid" id="seqPlaying"></div>
+          <div class="seq-row-label" id="seqNextLabel">64-step page</div>
+          <div class="seq-grid" id="seqNext"></div>
+        </div>
+        <p class="note">The right-column 3rd pad (CC 69 on Mini; Pro Steps CC 79) opens the <b>64-step sequencer page</b> in Pattern view and Keys mode: tap latches it, hold is temporary. Four bars show at a time: row 1/row 2 are steps 1-8 and 9-16 of the first bar, then the next three bars. Up/Down arrows switch bars 1-4 and 5-8; steps past the pattern length are dark and inert. Tapping a step with notes turns the whole step off and remembers all its notes; tapping the empty step again restores them. Tapping an empty step with no saved notes adds the last note played on the track (default C4 60, drum 53). Hold an XY key and press a step to add or remove that pitch on the step. Hold a step for twice the long-press time, then tap a later step to change the held step's note length; the covered steps show dim white. Releasing a held step does not toggle it.</p>
+      </section>
+
+      <section class="panel" id="snapshotPanel">
+        <h2>Snapshot / Hold State</h2>
+        <div class="kv-grid" id="snapshotState"></div>
+        <p class="note">Empty parameter snapshots are dim yellow and stored ones amber; empty filter snapshots are dim pink and stored ones purple; empty level snapshots are dim white and stored ones light blue. The active snapshot is always green; a modulation target pulses red. Long press arms store (pulsing white); Shift + long press arms delete (pulsing red). The SNAPSHOT modulators stay bright: yellow for parameters (row 2 column 4), light blue-green for filters and light blue for tape mix / FX I / FX II send levels (row 2 column 8).</p>
+      </section>
+
+      <section class="panel" id="logPanel">
+        <h2>Action Log</h2>
+        <div class="log-box" id="actionLog" aria-label="Action log"></div>
+      </section>
+
+      <section class="panel" id="guidePanel">
+        <h2>Quick Test Map</h2>
+        <ul class="guide-list">
+          <li><b>Session colors:</b> active track's playing pattern is purple (49) with notes or dim pink (58) empty; other patterns keep their normal colour.</li>
+          <li><b>Mute:</b> right column 4th button (CC 59), or Pro Track Controls Mute (CC 2). Hold or tap-latch it: on Mini the bottom grid row becomes dim/bright red mute pads; on Pro the grid stays unchanged and the Track Select 1-8 row becomes the mute pads. Tap a mute pad to toggle that track's mute. Mute pad pulses red when any track is muted.</li>
+          <li><b>Performance:</b> right column top button (CC 89). Quick tap opens and keeps Performance; hold opens only while held. The bottom three rows hold the 24 punch-in FX pads and 24 blue tape keys. The top two rows are send holds: pink (82) holds that track's Send 1 at max, purple (49) holds Send 2 at max; releasing restores the previous level. Shift is white (CC 19).</li>
+          <li><b>Keys subpages:</b> default is BAR; Left/Right cycles BAR → ARP → SNAPSHOT → BAR and shows that exact name on screen for tracks 1-8, 11 and 12. BAR and ARP take 2x7 (columns 0-6); SNAPSHOT takes rows 6-7 of all 8 columns. Undo is fixed on every page; Double/Clear are on BAR. Custom layouts: track 9 is a two-octave F keyboard (white keys rows 6/8, purple keys rows 5/7 pad columns 2-4, 6 and 7) with the BAR submenu on the top two rows, the Brain track mask on row 4 (green on, dim red off) and Undo; track 10 holds the Performance punch-in FX grid on the bottom three rows; track 14 has tape keys on rows 1-3, 3-pad tape mix faders (row 3 100%, row 4 50%, row 5 0% red) and the BAR/SNAPSHOT top menu; track 15 (FX I send) and track 16 (FX II send) have six-pad send faders on rows 1-6 for tracks 1-8 or 9-16 (Up/Down switch banks, 0% red) and the BAR/SNAPSHOT top menu; track 13 is blank; track 11 is a regular Keys grid or Drums when User settings → Track 11 is set to Drums.</li>
+          <li><b>Column 8:</b> blank by default (no pattern LEDs unless the CC 79 pattern-launch overlay is open). Shift+Right cycles Blank, Velocity, Volume, Send 1, Send 2 (forward only; Shift+Left opens the track selector). CC 79 opens the full-height pattern launch column. Column 8 faders and pattern launch cover the two snapshot pads in column 8 while active. The drum velocity view is five pads high (top max 127, bottom 1). Pitch bend uses two pads (up row 1, down row 0 of column 6).</li>
+          <li><b>64-step page:</b> right column 3rd pad (CC 69; Pro Steps CC 79) in Pattern view and Keys mode. Tap latches, hold is temporary. Up/Down switch bars 1-4 and 5-8. A step with notes is green; the playing step pulses white; a held step pulses yellow; the note length span is dim white. Tap a step with notes to turn it off and remember its notes; tap again to restore them; tap an empty step without saved notes to add the last played note. Hold an XY key and press a step to toggle that pitch. Hold a step for twice the long-press time, then tap a later step to change its note length.</li>
+          <li><b>Shift+Left modes:</b> in Pattern view the right column becomes a row launcher: right-column pads 1-8 launch that row's pattern on all eight tracks of the current bank (missing patterns are skipped); Up/Down change the pattern page. In Keys mode it becomes a track selector: right-column pads select tracks 1-8 or 9-16 (Up/Down or a second Shift+Left change the track page). Page 1-8 is dim blue (39) with the selected track light blue (37); page 9-16 is dim purple (51) with the selected track purple (49). Right arrow closes the mode. A selected Keys track stays until another track is selected there or the XY active track changes, which snaps Keys mode back to the XY active track.</li>
+          <li><b>Scene mode:</b> right column matches Pattern view (Mini: Performance, View, Label, Mute, Send 1, Send 2, Mixer, Shift; Pro: Send 1/Send 2/Mixer are dark and the bottom Track Controls provide Mute, Volume, Sends and Device). Label+scene cycles the scene colour and long-press pulses it; song slots show the scene colour (purple by default, even when labelled purple). Scene and song cues follow Scene quant.</li>
+          <li><b>Pattern bar view:</b> in Pattern mode CC 79 replaces bottom row with bars 1-8 for the active pattern; tap a bar to set its length. This works in Scene mode too.</li>
+          <li><b>Snapshot modulation:</b> on the SNAPSHOT page, hold the group's modulator pad (yellow row 2 column 4 for parameters, light blue-green row 2 column 8 for filters, light blue row 2 column 8 for tape mix / FX sends) and press one stored snapshot in that group to modulate from the current settings to that snapshot over the time left in the playing pattern. The target pulses red while modulating; the active snapshot is always green and transient colours reset when the modulator is released. Settings → Auto Capture Settings (row 6 column 6, row_up 2 column 5, default off) saves the starting settings to the next empty snapshot when modulating from unsaved settings.</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

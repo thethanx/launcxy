@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="790" viewBox="0 0 1320 790" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#586574"/></marker></defs>
+<rect width="1320" height="790" fill="#ffffff"/>
+<text x="36" y="46" font-size="26" fill="#1b2430" text-anchor="start" font-weight="800">Scene mode</text>
+<text x="36" y="72" font-size="14" fill="#586574" text-anchor="start" font-weight="500">Top four rows: 32 song slots. Bottom four rows: 32 scenes per page.</text>
+<rect x="80" y="185" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="104.5" y="212.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S25</text>
+<rect x="136" y="185" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="160.5" y="212.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S26</text>
+<rect x="192" y="185" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="216.5" y="212.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S27</text>
+<rect x="248" y="185" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="272.5" y="212.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S28</text>
+<rect x="304" y="185" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="328.5" y="212.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S29</text>
+<rect x="360" y="185" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="384.5" y="212.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S30</text>
+<rect x="416" y="185" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="440.5" y="212.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S31</text>
+<rect x="472" y="185" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="496.5" y="212.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S32</text>
+<rect x="80" y="241" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="104.5" y="268.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S17</text>
+<rect x="136" y="241" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="160.5" y="268.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S18</text>
+<rect x="192" y="241" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="216.5" y="268.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S19</text>
+<rect x="248" y="241" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="272.5" y="268.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S20</text>
+<rect x="304" y="241" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="328.5" y="268.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S21</text>
+<rect x="360" y="241" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="384.5" y="268.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S22</text>
+<rect x="416" y="241" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="440.5" y="268.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S23</text>
+<rect x="472" y="241" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="496.5" y="268.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S24</text>
+<rect x="80" y="297" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="104.5" y="324.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S9</text>
+<rect x="136" y="297" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="160.5" y="324.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S10</text>
+<rect x="192" y="297" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="216.5" y="324.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S11</text>
+<rect x="248" y="297" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="272.5" y="324.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S12</text>
+<rect x="304" y="297" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="328.5" y="324.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S13</text>
+<rect x="360" y="297" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="384.5" y="324.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S14</text>
+<rect x="416" y="297" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="440.5" y="324.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S15</text>
+<rect x="472" y="297" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="496.5" y="324.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S16</text>
+<rect x="80" y="353" width="49" height="49" fill="#6c46f5" rx="9"/>
+<text x="104.5" y="380.73" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="700">S1</text>
+<rect x="136" y="353" width="49" height="49" fill="#f6f8fb" rx="9"/>
+<text x="160.5" y="380.73" font-size="9.5" fill="#1b2430" text-anchor="middle" font-weight="700">S2</text>
+<rect x="192" y="353" width="49" height="49" fill="#6c46f5" rx="9"/>
+<text x="216.5" y="380.73" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="700">S3</text>
+<rect x="248" y="353" width="49" height="49" fill="#6c46f5" rx="9"/>
+<text x="272.5" y="380.73" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="700">S4</text>
+<rect x="304" y="353" width="49" height="49" fill="#6c46f5" rx="9"/>
+<text x="328.5" y="380.73" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="700">S5</text>
+<rect x="360" y="353" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="384.5" y="380.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S6</text>
+<rect x="416" y="353" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="440.5" y="380.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S7</text>
+<rect x="472" y="353" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="496.5" y="380.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">S8</text>
+<rect x="80" y="409" width="49" height="49" fill="#12c46b" rx="9"/>
+<text x="104.5" y="436.73" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<rect x="136" y="409" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="160.5" y="436.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">2</text>
+<rect x="192" y="409" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="216.5" y="436.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">3</text>
+<rect x="248" y="409" width="49" height="49" fill="#6c46f5" rx="9"/>
+<text x="272.5" y="436.73" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<rect x="304" y="409" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="328.5" y="436.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">5</text>
+<rect x="360" y="409" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="384.5" y="436.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">6</text>
+<rect x="416" y="409" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="440.5" y="436.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">7</text>
+<rect x="472" y="409" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="496.5" y="436.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">8</text>
+<rect x="80" y="465" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="104.5" y="492.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">9</text>
+<rect x="136" y="465" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="160.5" y="492.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">10</text>
+<rect x="192" y="465" width="49" height="49" fill="#6c46f5" rx="9"/>
+<text x="216.5" y="492.73" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="700">11</text>
+<rect x="248" y="465" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="272.5" y="492.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">12</text>
+<rect x="304" y="465" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="328.5" y="492.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">13</text>
+<rect x="360" y="465" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="384.5" y="492.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">14</text>
+<rect x="416" y="465" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="440.5" y="492.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">15</text>
+<rect x="472" y="465" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="496.5" y="492.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">16</text>
+<rect x="80" y="521" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="104.5" y="548.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">17</text>
+<rect x="136" y="521" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="160.5" y="548.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">18</text>
+<rect x="192" y="521" width="49" height="49" fill="#6c46f5" rx="9"/>
+<text x="216.5" y="548.73" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="700">19</text>
+<rect x="248" y="521" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="272.5" y="548.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">20</text>
+<rect x="304" y="521" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="328.5" y="548.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">21</text>
+<rect x="360" y="521" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="384.5" y="548.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">22</text>
+<rect x="416" y="521" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="440.5" y="548.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">23</text>
+<rect x="472" y="521" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="496.5" y="548.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">24</text>
+<rect x="80" y="577" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="104.5" y="604.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">25</text>
+<rect x="136" y="577" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="160.5" y="604.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">26</text>
+<rect x="192" y="577" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="216.5" y="604.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">27</text>
+<rect x="248" y="577" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="272.5" y="604.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">28</text>
+<rect x="304" y="577" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="328.5" y="604.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">29</text>
+<rect x="360" y="577" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="384.5" y="604.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">30</text>
+<rect x="416" y="577" width="49" height="49" fill="#232a35" rx="9" stroke="#35404e" stroke-width="1.5"/>
+<text x="440.5" y="604.73" font-size="9.5" fill="#9aa5b5" text-anchor="middle" font-weight="700">31</text>
+<rect x="472" y="577" width="49" height="49" fill="#6c46f5" rx="9"/>
+<text x="496.5" y="604.73" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="700">32</text>
+<text x="82" y="661" font-size="12.5" fill="#1b2430" text-anchor="start" font-weight="600">Top 4 rows: song slots (playhead pulses white, used slots purple by default). Bottom 4 rows: scenes 1-32 of the page.</text>
+<rect x="570" y="120" width="710" height="610" fill="#f4f6f9" rx="18" stroke="#d6dce5" stroke-width="1.5"/>
+<text x="592" y="154" font-size="17" fill="#1b2430" text-anchor="start" font-weight="800">Scene mode controls</text>
+<circle cx="598" cy="172" r="3" fill="#00a6ff"/>
+<text x="610" y="176" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Top 4 rows: 32 song slots. Tap a used slot to cue and play from there; hold Shift + long press to delete it.</text>
+<circle cx="598" cy="197.0" r="3" fill="#00a6ff"/>
+<text x="610" y="201.0" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Playhead slot pulses white; used slots show the scene colour label (purple default, never blue for a purple scene); next append slot is dim white. Cues follow Scene quant.</text>
+<circle cx="598" cy="222.0" r="3" fill="#00a6ff"/>
+<text x="610" y="226.0" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Bottom 4 rows: 32 scenes per page. Left / Right step scenes 1-32, 33-64, 65-96, 97-99.</text>
+<circle cx="598" cy="247.0" r="3" fill="#00a6ff"/>
+<text x="610" y="251.0" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Tap a used scene pad to play and loop it. Hold a scene pad and press a song slot to append it.</text>
+<circle cx="598" cy="272.0" r="3" fill="#00a6ff"/>
+<text x="610" y="276.0" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Right column matches Pattern view: Performance (89), View (79: bar lengths), Label (69, held), Mute (59), Send 1 (49), Send 2 (39), Mixer (29), Shift (19).</text>
+<circle cx="598" cy="297.0" r="3" fill="#00a6ff"/>
+<text x="610" y="301.0" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Hold Label (CC 69) to block play: tap a scene or song slot to cycle its colour; hold to pulse all its song instances. Shift+Left/Right switches track bank.</text>
+<circle cx="598" cy="322.0" r="3" fill="#00a6ff"/>
+<text x="610" y="326.0" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Hold Scene and tap an empty scene pad or Session to save the active scene.</text>
+<circle cx="598" cy="347.0" r="3" fill="#00a6ff"/>
+<text x="610" y="351.0" font-size="12" fill="#1b2430" text-anchor="start" font-weight="500">Delete: Shift + long press a used scene or song slot until it pulses red, then press it again.</text>
+<rect x="594" y="390" width="146.8" height="24" fill="#12c46b" rx="12"/>
+<text x="667.4" y="406.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">Current scene (used)</text>
+<rect x="594" y="422" width="123.04" height="24" fill="#6c46f5" rx="12"/>
+<text x="655.52" y="438.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">Other used scene</text>
+<rect x="594" y="454" width="176.5" height="24" fill="#6c46f5" rx="12"/>
+<text x="682.25" y="470.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">Song slot (used, default)</text>
+<rect x="594" y="486" width="164.62" height="24" fill="#f6f8fb" rx="12"/>
+<text x="676.31" y="502.5" font-size="11" fill="#1b2430" text-anchor="middle" font-weight="700">Playhead slot (pulsing)</text>
+<rect x="594" y="518" width="176.5" height="24" fill="#c12686" rx="12"/>
+<text x="682.25" y="534.5" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">Label hold / scene colour</text>
+<rect x="594" y="550" width="176.5" height="24" fill="#232a35" rx="12" stroke="#35404e" stroke-width="1"/>
+<text x="682.25" y="566.5" font-size="11" fill="#9aa5b5" text-anchor="middle" font-weight="700">Unused scene / empty slot</text>
+<text x="594" y="582" font-size="16" fill="#1b2430" text-anchor="start" font-weight="800">Scene order setting</text>
+<rect x="600" y="598" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="617.0" y="615.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">1</text>
+<rect x="640" y="598" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="657.0" y="615.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">2</text>
+<rect x="680" y="598" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="697.0" y="615.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">3</text>
+<rect x="600" y="632" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="617.0" y="649.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">4</text>
+<rect x="640" y="632" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="657.0" y="649.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">5</text>
+<rect x="680" y="632" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="697.0" y="649.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">6</text>
+<rect x="600" y="666" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="617.0" y="683.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">7</text>
+<rect x="640" y="666" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="657.0" y="683.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">8</text>
+<rect x="680" y="666" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="697.0" y="683.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">9</text>
+<text x="730" y="618" font-size="12" fill="#1b2430" text-anchor="start" font-weight="700">Descending (default)</text>
+<text x="730" y="636" font-size="11" fill="#586574" text-anchor="start" font-weight="500">scene 1 top-left</text>
+<rect x="900" y="598" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="917.0" y="615.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">7</text>
+<rect x="940" y="598" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="957.0" y="615.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">8</text>
+<rect x="980" y="598" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="997.0" y="615.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">9</text>
+<rect x="900" y="632" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="917.0" y="649.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">4</text>
+<rect x="940" y="632" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="957.0" y="649.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">5</text>
+<rect x="980" y="632" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="997.0" y="649.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">6</text>
+<rect x="900" y="666" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="917.0" y="683.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">1</text>
+<rect x="940" y="666" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="957.0" y="683.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">2</text>
+<rect x="980" y="666" width="34" height="28" fill="#232a35" rx="14.0" stroke="#35404e" stroke-width="1.5"/>
+<text x="997.0" y="683.4" font-size="10" fill="#f4f6fa" text-anchor="middle" font-weight="700">3</text>
+<text x="1030" y="618" font-size="12" fill="#1b2430" text-anchor="start" font-weight="700">Ascending</text>
+<text x="1030" y="636" font-size="11" fill="#586574" text-anchor="start" font-weight="500">scene 1 bottom-left</text>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "id": "launchpad",
+  "name": "LAUNCXY",
+  "description": "LAUNCXY: Launchpad Mini/Pro MK3 patterns, scenes, Keys, arp, snapshots, faders, settings and project storage.",
+  "note": "LAUNCXY: patterns, scenes, Keys, arp, snapshots, faders and per-project settings.",
+  "claims": [],
+  "actions": [],
+  "capabilities": [
+    "pattern_cc",
+    "pattern_notes"
+  ],
+  "motion": true
+}
